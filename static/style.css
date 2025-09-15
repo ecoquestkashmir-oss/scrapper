@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; background:#f7f7fb; color:#222; }
+.container { max-width:720px; margin:32px auto; background:white; padding:20px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+label { display:block; margin-bottom:12px; }
+input, select { padding:8px; font-size:1rem; width:100%; box-sizing:border-box; }
+button { padding:10px 16px; font-size:1rem; cursor:pointer; }
+pre { background:#f0f0f4; padding:12px; border-radius:6px; white-space:pre-wrap; word-break:break-word; }
